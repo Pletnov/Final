@@ -1,0 +1,13 @@
+===== REPORT =====
+
+File: D:\System_Programming\wordsToExtendExam.txt
+Size: 53 bytes
+HelloWorldPasswordCount == 1
+Replacements: 1
+----------------------
+File: D:\System_Programming\Final\exampleWordsExam.txt
+Size: 53 bytes
+HelloWorldPasswordCount == 1
+Replacements: 1
+----------------------
+
